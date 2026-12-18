@@ -1,0 +1,86 @@
+[
+  {
+    "id": "test_00",
+    "imagen": "datos/imagenes/test_00.png",
+    "pregunta": "What shape and color are shown in the image?",
+    "esperado": {
+      "shape": "circle",
+      "color": "red"
+    },
+    "base": "The image contains a circle.",
+    "ajustado": "{\"shape\": \"circle\", \"color\": \"red\"}",
+    "metricas_base": {
+      "json": false,
+      "esquema": false,
+      "contenido": false
+    },
+    "metricas_ajustado": {
+      "json": true,
+      "esquema": true,
+      "contenido": true
+    }
+  },
+  {
+    "id": "test_01",
+    "imagen": "datos/imagenes/test_01.png",
+    "pregunta": "What shape and color are shown in the image?",
+    "esperado": {
+      "shape": "square",
+      "color": "blue"
+    },
+    "base": "The image contains a square with a blue color.",
+    "ajustado": "{\"shape\": \"square\", \"color\": \"blue\"}",
+    "metricas_base": {
+      "json": false,
+      "esquema": false,
+      "contenido": false
+    },
+    "metricas_ajustado": {
+      "json": true,
+      "esquema": true,
+      "contenido": true
+    }
+  },
+  {
+    "id": "test_02",
+    "imagen": "datos/imagenes/test_02.png",
+    "pregunta": "What shape and color are shown in the image?",
+    "esperado": {
+      "shape": "circle",
+      "color": "green"
+    },
+    "base": "The image contains a circle.",
+    "ajustado": "{\"shape\": \"circle\", \"color\": \"green\"}",
+    "metricas_base": {
+      "json": false,
+      "esquema": false,
+      "contenido": false
+    },
+    "metricas_ajustado": {
+      "json": true,
+      "esquema": true,
+      "contenido": true
+    }
+  },
+  {
+    "id": "test_03",
+    "imagen": "datos/imagenes/test_03.png",
+    "pregunta": "What shape and color are shown in the image?",
+    "esperado": {
+      "shape": "square",
+      "color": "yellow"
+    },
+    "base": "The image contains a yellow square.",
+    "ajustado": "{\"shape\": \"square\", \"color\": \"yellow\"}",
+    "metricas_base": {
+      "json": false,
+      "esquema": false,
+      "contenido": false
+    },
+    "metricas_ajustado": {
+      "json": true,
+      "esquema": true,
+      "contenido": true
+    }
+  }
+]
